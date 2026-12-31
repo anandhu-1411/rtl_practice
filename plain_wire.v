@@ -1,6 +1,6 @@
 module plain_wire(
   input wire  a,
-  output wire y
+  output y // default wire datatype
 );
   // Connect a straight through to y.
   assign y=a;
