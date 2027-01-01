@@ -4,3 +4,10 @@ Day-1
 ~ plain_wire
 ~ Not Gate
 ~ And Gate
+~ or Gate
+~ nand Gate
+~ Nor Gate
+~ xor Gate
+~ xnor Gate
+~ 3 input And Gate
+~ 3 input or Gate
