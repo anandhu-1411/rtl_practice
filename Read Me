@@ -2,6 +2,7 @@ RTL Practice:
 Aim is to upddate everything I learn about Digital Design (RTL Coding).
 Day-1
 ~ plain_wire
+Day-2
 ~ Not Gate
 ~ And Gate
 ~ or Gate
@@ -11,3 +12,10 @@ Day-1
 ~ xnor Gate
 ~ 3 input And Gate
 ~ 3 input or Gate
+~ Parameterized AND gate
+~ 3 bit Parity
+~ Majority3 
+~ AND Reduction over a Bus
+~ OR Reduction over a Bus
+~ Parity of a byte
+~ 
